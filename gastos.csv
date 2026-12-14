@@ -1,0 +1,11 @@
+codigo,descripcion,categoria,proveedor,fecha,cantidad,precio_unitario
+G001,Laptop Lenovo ThinkPad E14,Equipo,Multimax,12/01/2026,3,849.99
+G002,Monitor Dell 24 pulgadas,Equipo,Panafoto,12/01/2026,3,179.50
+G003,Licencia Microsoft 365 Business,Software,Microsoft,03/02/2026,5,150.00
+G004,Servicio de internet fibra 300 Mbps,Servicio,Cable & Wireless,01/03/2026,1,89.95
+G005,Mouse inalámbrico Logitech M185,Accesorio,Panafoto,18/03/2026,6,19.99
+G006,Router TP-Link Archer AX55,Equipo,Multimax,07/05/2026,1,129.00
+G007,Antivirus ESET Endpoint,Software,ESET,22/06/2026,5,42.50
+G008,Mantenimiento preventivo de equipos,Servicio,TecnoServicios Panamá,15/08/2026,1,220.00
+G009,Impresora HP LaserJet M111w,Equipo,Panafoto,10/09/2026,1,159.99
+G010,Teclado Logitech K120,Accesorio,Multimax,02/10/2026,4,14.95
